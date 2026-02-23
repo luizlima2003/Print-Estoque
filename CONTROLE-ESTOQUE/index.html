@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Print Estoque</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1><img src="Logo_header.png" alt="Print Estoque" width="170"></h1>
+  <button onclick="logout()">🚪 Sair</button>
+
+  <input type="text" id="busca" placeholder="🔍 Buscar produto..." onkeyup="renderizar()" />
+
+  <form id="form-produto">
+    <input type="text" id="nome" placeholder="Nome do produto" required />
+    <input type="number" id="quantidade" placeholder="Quantidade inicial" required />
+    <input type="number" id="preco" placeholder="Preço (R$)" required />
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Produto</th>
+        <th>Qtd Atual</th>
+        <th>Preço</th>
+        <th>Movimentar</th>
+        <th>Histórico</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="lista-produtos"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
